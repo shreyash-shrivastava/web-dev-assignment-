@@ -1,1 +1,204 @@
+<html>
+<head>
+    <title>My Portfolio</title>
 
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav aria-label="Main Navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <img src="shrey.jpeg"
+                 alt="Profile photo"
+                 width="200"
+                 height="200">
+
+            <h2>Hey there, I'm Shreyash Shrivastava</h2>
+
+            <p>
+                I'm a student, developer and drone pilot interested in
+                programming, AI, robotics, drones and web development.
+            </p>
+            <p>
+                WORKS ON COFFEE
+            </p>
+
+            <a href="#projects">View My Projects</a>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                I enjoy building Robots and currently learning deep learning.
+                MY strengths are in artificial intelligence, robotics, drones
+                and web development.
+            </p>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section id="projects">
+
+            <h2>My Projects</h2>
+
+            <article>
+                <h3>AI Robot</h3>
+                <p>
+                    A Raspberry Pi robot that uses AI,
+                    voice interaction and computer vision.
+                </p>
+            </article>
+
+            <article>
+                <h3>Gesture Mouse</h3>
+                <p>
+                    A project that controls the computer mouse
+                    using hand gestures.
+                </p>
+            </article>
+
+            <article>
+                <h3>FPV Drone</h3>
+                <p>
+                    A custom FPV drone project using a
+                    flight controller, GPS and FPV camera, lider, nav mapping.
+                </p>
+            </article>
+
+        </section>
+
+
+        <!-- Skills Section -->
+        <section id="skills">
+
+            <h2>My Skills</h2>
+
+            <table>
+
+                <caption>Technical Skills</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Skill</th>
+                        <th scope="col">Level</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>UAV and Robotics</td>
+                        <td>Advance</td>
+                    <tr>
+                        <td>Python</td>
+                        <td>Intermediate</td>
+                    </tr>
+
+                    <tr>
+                        <td>HTML & CSS</td>
+                        <td>Intern</td>
+       <tr>
+                        <td>JavaScript</td>
+                        <td>Beginner</td>
+                    </tr>
+
+                    <tr>
+                        <td>ROS 2</td>
+                        <td>Learning</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+       
+                        <!-- Contact Section -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="message">Message:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Write your message"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+<!-- Social Media Buttons -->
+
+<div class="social-buttons">
+
+    <a href="https://www.linkedin.com/in/shreyash-shrivastava-974054371?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="social-btn">
+        LinkedIn
+    </a>
+
+    <a href="https://github.com/shreyash-shrivastava"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="social-btn">
+        GitHub
+    </a>
+
+</div>
+
+
+    <footer>
+        <p>&copy; 2026 Shreyash</p>
+    </footer>
+
+</body>
+</html>
